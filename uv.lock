@@ -21,6 +21,7 @@ dependencies = [
     { name = "pydantic" },
     { name = "pydantic-settings" },
     { name = "python-multipart" },
+    { name = "requests" },
     { name = "uvicorn", extra = ["standard"] },
     { name = "vieneu" },
 ]
@@ -60,13 +61,14 @@ requires-dist = [
     { name = "pydantic", specifier = ">=2.9" },
     { name = "pydantic-settings", specifier = ">=2.6" },
     { name = "python-multipart", specifier = ">=0.0.9" },
+    { name = "requests", specifier = ">=2.31" },
     { name = "soundfile", marker = "extra == 'en'", specifier = ">=0.12" },
     { name = "soundfile", marker = "extra == 'ja'", specifier = ">=0.12" },
     { name = "torch", marker = "extra == 'clone'", specifier = ">=2.8.0" },
     { name = "torchaudio", marker = "extra == 'clone'", specifier = ">=2.8.0" },
     { name = "transformers", marker = "extra == 'clone'", specifier = "==4.57.6" },
     { name = "uvicorn", extras = ["standard"], specifier = ">=0.32" },
-    { name = "vieneu", specifier = ">=3.8.3" },
+    { name = "vieneu", specifier = ">=3.8.6" },
 ]
 provides-extras = ["clone", "asr", "en", "ja"]
 
@@ -1990,7 +1992,7 @@ wheels = [
 
 [[package]]
 name = "vieneu"
-version = "3.8.3"
+version = "3.8.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "gradio" },
@@ -2005,9 +2007,9 @@ dependencies = [
     { name = "soxr" },
     { name = "tokenizers" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/65/4b/6f049079df241b3bb1a4345c2a575a1d535fc0302d6ca604753cb0db4bc1/vieneu-3.8.3.tar.gz", hash = "sha256:c54cfe71039ed77e9d7ebf68a41bd3c313d0b95172aa1aae73b07964e2ab6455", size = 2637961, upload-time = "2026-09-23T10:23:05.66Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0c/b5/099382dc495ec38164e1a550329d8c0a60237fc2edce5809d94c56de1cff/vieneu-3.8.6.tar.gz", hash = "sha256:1264388135c3a84738191c6c4351e01ac43d599a4f6a93e1eacf97db37b1fed3", size = 2658727, upload-time = "2026-12-01T15:22:48.168Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/fc/9c/e7b624412b8a734d6b1cd8ca6209f88a309464b05393c40f2e316ec90885/vieneu-3.8.3-py3-none-any.whl", hash = "sha256:7388d166e65746f5bb075bf8094d324f8131a82393680b712260d6f2f983ef06", size = 2643059, upload-time = "2026-09-23T10:23:03.593Z" },
+    { url = "https://files.pythonhosted.org/packages/b8/a9/30d9b0cada730876d5922a18b758955d2ad6deda58b831a9631b937b32ed/vieneu-3.8.6-py3-none-any.whl", hash = "sha256:b29442b56918cabcb61ca3fe7a391b26578cac7d78622099eeaca8a3a71c38b6", size = 2655395, upload-time = "2026-12-01T15:22:46.905Z" },
 ]
 
 [[package]]
